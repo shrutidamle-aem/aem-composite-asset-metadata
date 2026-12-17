@@ -9,7 +9,9 @@ This repo shows how to:
 
 Companion code for the article *Repeating groups in AEM asset metadata: the missing field type*.
 
-![Example asset: sofa, lamp and rug](samples/living-room-0042-preview.png)
+![Example asset: corner sofa, floor lamp, nesting tables and chevron rug](samples/living-room-0042-preview.png)
+
+*Photo by [Sven Brandsma](https://unsplash.com/@seffen99) on [Unsplash](https://unsplash.com/photos/light-candle-on-round-white-coffee-table-and-sectional-sofa-GZ5cKOgeIB0).*
 
 ## The example
 
@@ -41,7 +43,7 @@ Files sit at the same paths as in an [AEM Project Archetype](https://github.com/
 | `ui.content/.../_cq_tags/shoot` | Sample tags, including `synonyms`. |
 | `ui.config/.../config.author/...CustomDamWorkflowRunnerImpl.cfg.json` | Runs the model after asset processing for `/content/dam/products`. |
 | `ui.config/.../config/...RepositoryInitializer~products-shown.cfg.json` | Registers the `shoot` namespace before the first upload. |
-| `samples/living-room-0042.tif` (`.xmp`) | A small test image carrying the XMP above. |
+| `samples/living-room-0042.tif` (`.xmp`) | Test image with four products in its XMP: sofa, floor lamp, nesting tables, rug. "Anthracite", "SS27" and the sizes resolve through tag synonyms; the lamp's size is `None` and stays empty. |
 
 ## Adding it to your project
 
@@ -69,4 +71,6 @@ Files sit at the same paths as in an [AEM Project Archetype](https://github.com/
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+Code: MIT. See [LICENSE](LICENSE).
+
+Sample photo: by Sven Brandsma, used under the [Unsplash License](https://unsplash.com/license).

@@ -27,24 +27,32 @@
         jcr:primaryType="cq:Tag"
         jcr:title="Colour"
         sling:resourceType="cq/tagging/components/tag">
+        <charcoal
+            jcr:primaryType="cq:Tag"
+            jcr:title="Charcoal"
+            sling:resourceType="cq/tagging/components/tag"
+            synonyms="[Anthracite]"/>
+        <black
+            jcr:primaryType="cq:Tag"
+            jcr:title="Black"
+            sling:resourceType="cq/tagging/components/tag"/>
+        <white
+            jcr:primaryType="cq:Tag"
+            jcr:title="White"
+            sling:resourceType="cq/tagging/components/tag"/>
         <sage
             jcr:primaryType="cq:Tag"
             jcr:title="Sage"
-            sling:resourceType="cq/tagging/components/tag"/>
-        <brass
-            jcr:primaryType="cq:Tag"
-            jcr:title="Brass"
             sling:resourceType="cq/tagging/components/tag"/>
         <off-white
             jcr:primaryType="cq:Tag"
             jcr:title="Off-white"
             sling:resourceType="cq/tagging/components/tag"
             synonyms="[Ecru]"/>
-        <charcoal
+        <brass
             jcr:primaryType="cq:Tag"
-            jcr:title="Charcoal"
-            sling:resourceType="cq/tagging/components/tag"
-            synonyms="[Anthracite]"/>
+            jcr:title="Brass"
+            sling:resourceType="cq/tagging/components/tag"/>
     </colour>
     <size
         jcr:primaryType="cq:Tag"
@@ -70,10 +78,6 @@
         jcr:primaryType="cq:Tag"
         jcr:title="Material"
         sling:resourceType="cq/tagging/components/tag">
-        <linen
-            jcr:primaryType="cq:Tag"
-            jcr:title="Linen"
-            sling:resourceType="cq/tagging/components/tag"/>
         <wool
             jcr:primaryType="cq:Tag"
             jcr:title="Wool"
@@ -81,6 +85,14 @@
         <oak
             jcr:primaryType="cq:Tag"
             jcr:title="Oak"
+            sling:resourceType="cq/tagging/components/tag"/>
+        <metal
+            jcr:primaryType="cq:Tag"
+            jcr:title="Metal"
+            sling:resourceType="cq/tagging/components/tag"/>
+        <linen
+            jcr:primaryType="cq:Tag"
+            jcr:title="Linen"
             sling:resourceType="cq/tagging/components/tag"/>
         <brass
             jcr:primaryType="cq:Tag"
