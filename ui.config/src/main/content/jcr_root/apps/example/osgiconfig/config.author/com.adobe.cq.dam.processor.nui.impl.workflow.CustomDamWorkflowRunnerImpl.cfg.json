@@ -1,0 +1,6 @@
+{
+  "runDefaultWorkflow": true,
+  "postProcWorkflowsByPath": [
+    "/content/dam/products:/var/workflow/models/example-products-shown"
+  ]
+}

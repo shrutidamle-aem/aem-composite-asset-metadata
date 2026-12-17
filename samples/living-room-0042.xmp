@@ -1,0 +1,34 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:shoot="http://ns.example.com/shoot/1.0/">
+   <dc:title><rdf:Alt><rdf:li xml:lang="x-default">Living room, spring campaign</rdf:li></rdf:Alt></dc:title>
+   <shoot:ProductSKU><rdf:Seq>
+    <rdf:li>SOF-1042</rdf:li>
+    <rdf:li>LMP-0311</rdf:li>
+    <rdf:li>RUG-2207</rdf:li>
+   </rdf:Seq></shoot:ProductSKU>
+   <shoot:Collection><rdf:Seq>
+    <rdf:li>SS27</rdf:li>
+    <rdf:li>SS27</rdf:li>
+    <rdf:li>Core</rdf:li>
+   </rdf:Seq></shoot:Collection>
+   <shoot:Colour><rdf:Seq>
+    <rdf:li>Sage</rdf:li>
+    <rdf:li>Brass</rdf:li>
+    <rdf:li>Ecru</rdf:li>
+   </rdf:Seq></shoot:Colour>
+   <shoot:Size><rdf:Seq>
+    <rdf:li>L</rdf:li>
+    <rdf:li>None</rdf:li>
+    <rdf:li>M</rdf:li>
+   </rdf:Seq></shoot:Size>
+   <shoot:Material><rdf:Seq>
+    <rdf:li>Linen</rdf:li>
+    <rdf:li>Brass</rdf:li>
+    <rdf:li>Wool</rdf:li>
+   </rdf:Seq></shoot:Material>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

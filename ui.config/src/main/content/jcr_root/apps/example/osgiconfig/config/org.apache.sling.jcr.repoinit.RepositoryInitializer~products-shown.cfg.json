@@ -1,0 +1,5 @@
+{
+  "scripts": [
+    "register namespace (shoot) http://ns.example.com/shoot/1.0/"
+  ]
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Narrow roots only: never package the whole metadataschema or /conf/global. -->
+<workspaceFilter version="1.0">
+    <filter root="/conf/global/settings/dam/adminui-extension/metadataschema/products-shown"/>
+    <filter root="/conf/global/settings/workflow/models/example-products-shown"/>
+    <filter root="/var/workflow/models/example-products-shown"/>
+    <filter root="/content/cq:tags/shoot" mode="merge"/>
+</workspaceFilter>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Design-time model. The runtime copy is /var/workflow/models/example-products-shown (in this
+  package too): keep both in sync. Editing here in the model editor needs a "Sync".
+
+  Post-processing, started by the AEMaaCS Custom Workflow Runner (CustomDamWorkflowRunnerImpl).
+  Same shape as the product's "Assets Cloud Post-Processing" model plus our step in front:
+    1. Example: Map products shown   (com.example.aem.metadata.ProductsShownProcess)
+    2. Workflow Completed            (marks the asset Processed; must stay last)
+-->
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:tags="[workflow:dam]"
+        cq:template="/libs/cq/workflow/templates/model"
+        jcr:description="Post-processing: fills the composite Products shown field from the shoot: XMP arrays."
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Example: Products Shown Post-Processing"
+        sling:resourceType="cq/workflow/components/pages/model"
+        transient="true">
+        <flow
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="foundation/components/parsys">
+            <productsshown
+                jcr:description="Builds jcr:content/metadata/productsShown from shoot:ProductSKU, shoot:Collection, shoot:Colour, shoot:Size and shoot:Material."
+                jcr:primaryType="nt:unstructured"
+                jcr:title="Example: Map products shown"
+                sling:resourceType="cq/workflow/components/model/process">
+                <metaData
+                    jcr:primaryType="nt:unstructured"
+                    PROCESS="com.example.aem.metadata.ProductsShownProcess"
+                    PROCESS_AUTO_ADVANCE="true"/>
+            </productsshown>
+            <damupdateassetworkflowcompletedprocess
+                jcr:description="This process will send the DamEvent.Type.DAM_UPDATE_ASSET_WORKFLOW_COMPLETED event and mark the asset as Processed."
+                jcr:primaryType="nt:unstructured"
+                jcr:title="Workflow Completed"
+                sling:resourceType="dam/components/workflow/damupdateassetworkflowcompletedprocess">
+                <metaData
+                    jcr:primaryType="nt:unstructured"
+                    PROCESS="com.day.cq.dam.core.impl.process.DamUpdateAssetWorkflowCompletedProcess"
+                    PROCESS_AUTO_ADVANCE="true"/>
+            </damupdateassetworkflowcompletedprocess>
+        </flow>
+    </jcr:content>
+</jcr:root>
